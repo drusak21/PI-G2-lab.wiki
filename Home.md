@@ -8,7 +8,7 @@
 * Prikaz rezultata kontinuiranog praćenja
 
 
-## Funkcionalni zahtjevi
+## Tablica zahtjeva
 Identifikator|FZ-1
 -|-
 Zahtjev|Sustav će omogućiti da se prijaviti mogu samo nastavnici.
