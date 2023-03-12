@@ -1,5 +1,5 @@
 ## Popis zahtjeva 
-* Prijava profesora u sustav
+* Prijava nastavnika u sustav
 * Definirati elemente praćenja i uvjete
 * Definirati bodovnu skalu
 * Evidentirati studente koji su upisani u kolegij
@@ -9,9 +9,26 @@
 
 
 ## Funkcionalni zahtjevi
-2.|Općeniti opis
+Identifikator|FZ-1
 -|-
-2.1.|Perspektiva proizvoda|Softversko rješenje
-2.2.|Funkcije proizvoda|Glavne funkcije
-2.3.|Karakteristike korisnika|Grupe/uloge korisnika
+Zahtjev|Sustav će omogućiti da se prijaviti mogu samo nastavnici.
+Obrazloženje|Zahtjev postoji zbog sigurnosti podataka.
+Način provjere|Prijava sa nepostojećom zaporkom.
+Prioritet[1-5] | 1
+Izvor/porijelko | Model praćenja APP - Korisnički zahtjevi
 
+Identifikator|FZ-2
+-|-
+Zahtjev|Sustav će omogućiti definiranje elemenata praćenja i uvjeta.
+Obrazloženje|Zahtjev postoji zbog mogućnosti za promjenom modela praćenja.
+Način provjere|Promjena nekog od elemanta praćenja.
+Prioritet[1-5] | 2
+Izvor/porijelko | Model praćenja APP - Korisnički zahtjevi
+
+Identifikator|FZ-3
+-|-
+Zahtjev|Sustav će omogućiti da se prijaviti mogu samo nastavnici.
+Obrazloženje|Zahtjev postoji zbog sigurnosti podataka.
+Način provjere|Prijava sa nepostojećom zaporkom.
+Prioritet[1-5] | 1
+Izvor/porijelko | Model praćenja APP - Korisnički zahtjevi
